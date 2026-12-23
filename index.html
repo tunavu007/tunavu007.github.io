@@ -1,13 +1,38 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
-    <title>My Personal Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Kho Dữ Liệu Cá Nhân</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>i love tiktok and python at the same time
-        anyway this is my first website</h1>
-    <p> in this town, every body have a shit
-        except me
-        i have no shtt at all .</p>
+    <header>
+        <div class="container">
+            <h1>Blog & Kho Dữ Liệu</h1>
+            <p>Chia sẻ kiến thức, bài viết và tài liệu Word / Excel miễn phí</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="toolbar">
+            <input type="text" id="searchInput" placeholder="Tìm kiếm bài viết hoặc tên tài liệu...">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Tất cả</button>
+                <button class="filter-btn" data-filter="blog">Bài Blog</button>
+                <button class="filter-btn" data-filter="file">File Word / Excel</button>
+            </div>
+        </div>
+
+        <div id="content-list" class="grid"></div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 - Xây dựng bởi tunavu007 trên GitHub Pages</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
 </body>
 </html>
