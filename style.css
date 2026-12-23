@@ -1,0 +1,30 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+body { background-color: #f4f6f8; color: #1e293b; line-height: 1.6; }
+.container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+header { background: #0f172a; color: #fff; padding: 40px 0; text-align: center; margin-bottom: 30px; }
+header h1 { font-size: 2rem; margin-bottom: 8px; }
+header p { color: #94a3b8; }
+
+.toolbar { display: flex; flex-wrap: wrap; gap: 15px; justify-content: space-between; margin-bottom: 25px; }
+#searchInput { flex: 1; min-width: 250px; padding: 10px 15px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 1rem; }
+.filters { display: flex; gap: 8px; }
+.filter-btn { padding: 10px 16px; border: 1px solid #cbd5e1; background: #fff; border-radius: 6px; cursor: pointer; font-weight: 500; }
+.filter-btn.active { background: #2563eb; color: #fff; border-color: #2563eb; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; }
+.card { background: #fff; border-radius: 8px; padding: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); display: flex; flex-direction: column; justify-content: space-between; }
+.badge { display: inline-block; padding: 4px 10px; border-radius: 4px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; margin-bottom: 10px; width: fit-content; }
+.badge.blog { background: #dbeafe; color: #1d4ed8; }
+.badge.word { background: #e0e7ff; color: #3730a3; }
+.badge.excel { background: #dcfce7; color: #15803d; }
+
+.card h2 { font-size: 1.2rem; margin-bottom: 8px; color: #0f172a; }
+.card .date { font-size: 0.85rem; color: #64748b; margin-bottom: 12px; }
+.card p { font-size: 0.95rem; color: #475569; margin-bottom: 16px; }
+
+.btn-action { display: inline-block; text-align: center; padding: 10px 14px; background: #2563eb; color: #fff; text-decoration: none; border-radius: 6px; font-weight: 500; }
+.btn-action.download { background: #16a34a; }
+.btn-action:hover { opacity: 0.9; }
+
+footer { text-align: center; padding: 30px 0; margin-top: 50px; color: #64748b; font-size: 0.9rem; }
